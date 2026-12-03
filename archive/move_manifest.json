@@ -1,0 +1,138 @@
+[
+  {
+    "original": "knownCanonical.multiz100way.exonNuc.fa.gz",
+    "current": "data/inputs/knownCanonical.multiz100way.exonNuc.fa.gz"
+  },
+  {
+    "original": "Exon_Conservation_Share_Split copy.csv",
+    "current": "archive/legacy/Exon_Conservation_Share_Split copy.csv"
+  },
+  {
+    "original": "5ss_sequences_copy.txt",
+    "current": "archive/legacy/5ss_sequences_copy.txt"
+  },
+  {
+    "original": "hg38dataset.csv",
+    "current": "archive/legacy/hg38dataset.csv"
+  },
+  {
+    "original": "ucsc_gtf_download_log.csv",
+    "current": "data/inputs/ucsc_gtf_download_log.csv"
+  },
+  {
+    "original": "Splice_Site_Calc.ipynb",
+    "current": "archive/notebooks/Splice_Site_Calc.ipynb"
+  },
+  {
+    "original": "ultrain_exon_summary_20pct_pm3_normalized.csv",
+    "current": "results/existing/ultrain_exon_summary_20pct_pm3_normalized.csv"
+  },
+  {
+    "original": "ultra_in_gene_summary_20pct_pm3.csv",
+    "current": "archive/legacy/ultra_in_gene_summary_20pct_pm3.csv"
+  },
+  {
+    "original": "check.ipynb",
+    "current": "archive/notebooks/check.ipynb"
+  },
+  {
+    "original": "mart_exportreals.txt",
+    "current": "archive/legacy/mart_exportreals.txt"
+  },
+  {
+    "original": "vicPac2.refGene.gtf.gz",
+    "current": "archive/legacy/vicPac2.refGene.gtf.gz"
+  },
+  {
+    "original": "ultra_in_alignment.csv",
+    "current": "archive/legacy/ultra_in_alignment.csv"
+  },
+  {
+    "original": "ultra_in_exon_summary_20pct_pm3.csv",
+    "current": "archive/legacy/ultra_in_exon_summary_20pct_pm3.csv"
+  },
+  {
+    "original": "output5ss_copy.txt",
+    "current": "data/inputs/output5ss_copy.txt"
+  },
+  {
+    "original": "ultrain_detail_20pct_pm3.csv",
+    "current": "archive/legacy/ultrain_detail_20pct_pm3.csv"
+  },
+  {
+    "original": "skimmed.txt",
+    "current": "data/inputs/skimmed.txt"
+  },
+  {
+    "original": "ucsc_species_gtf_files",
+    "current": "data/inputs/ucsc_species_gtf_files"
+  },
+  {
+    "original": "fail_multiz.ipynb",
+    "current": "archive/notebooks/fail_multiz.ipynb"
+  },
+  {
+    "original": "mart_exportrealnostrand.txt",
+    "current": "archive/legacy/mart_exportrealnostrand.txt"
+  },
+  {
+    "original": "knownCanonical.multiz100way.exonNuc.fa",
+    "current": "archive/legacy/knownCanonical.multiz100way.exonNuc.fa"
+  },
+  {
+    "original": "missing_gene_name_rows.csv",
+    "current": "archive/legacy/missing_gene_name_rows.csv"
+  },
+  {
+    "original": "gencode.v49.annotation.gtf",
+    "current": "archive/legacy/gencode.v49.annotation.gtf"
+  },
+  {
+    "original": "PhyloPCalc.ipynb",
+    "current": "archive/notebooks/PhyloPCalc.ipynb"
+  },
+  {
+    "original": "output3ss_copy.txt",
+    "current": "data/inputs/output3ss_copy.txt"
+  },
+  {
+    "original": "vicPac2.refGene.gtf",
+    "current": "archive/legacy/vicPac2.refGene.gtf"
+  },
+  {
+    "original": ".ipynb_checkpoints",
+    "current": "archive/legacy/.ipynb_checkpoints"
+  },
+  {
+    "original": "multiz.ipynb",
+    "current": "archive/notebooks/multiz.ipynb"
+  },
+  {
+    "original": "phylop_hg38.csv",
+    "current": "archive/legacy/phylop_hg38.csv"
+  },
+  {
+    "original": "3ss_sequences_copy.txt",
+    "current": "archive/legacy/3ss_sequences_copy.txt"
+  },
+  {
+    "original": "prepared_exons_for_ultrain.csv",
+    "current": "archive/legacy/prepared_exons_for_ultrain.csv"
+  },
+  {
+    "original": "ultrain_exon_summary_20pct_pm3.csv",
+    "current": "data/checkpoints/ultrain_exon_summary_20pct_pm3.csv"
+  },
+  {
+    "original": "main.csv",
+    "current": "data/checkpoints/main.csv"
+  },
+  {
+    "original": "Splice_Site_Score_Merge.ipynb",
+    "current": "archive/notebooks/Splice_Site_Score_Merge.ipynb"
+  },
+  {
+    "original": "mart_export.txt",
+    "current": "archive/legacy/mart_export.txt"
+  }
+]
